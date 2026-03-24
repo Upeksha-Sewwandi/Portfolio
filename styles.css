@@ -1,0 +1,321 @@
+/* ============ CUSTOM STYLES & ANIMATIONS ============ */
+
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* ============ RESPONSIVE MOBILE MENU ============ */
+/* RESPONSIVE FIX: Mobile menu smooth transition with max-height animation */
+#mobile-menu {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out;
+}
+
+#mobile-menu:not(.hidden) {
+    max-height: 500px;
+    transition: max-height 0.3s ease-in;
+}
+
+/* Prevent body scroll when menu is open */
+body.menu-open {
+    overflow: hidden;
+}
+
+/* RESPONSIVE FIX: Prevent horizontal scrolling on all devices */
+body {
+    overflow-x: hidden;
+}
+
+html {
+    overflow-x: hidden;
+}
+
+/* ============ TEXT GRADIENTS ============ */
+.text-gradient {
+    background: linear-gradient(135deg, #60a5fa, #a78bfa, #f472b6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: gradientShift 8s ease infinite;
+}
+
+@keyframes gradientShift {
+    0%, 100% {
+        background: linear-gradient(135deg, #60a5fa, #a78bfa, #f472b6);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+    }
+    50% {
+        background: linear-gradient(135deg, #a78bfa, #f472b6, #60a5fa);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+    }
+}
+
+/* ============ ANIMATIONS ============ */
+
+/* Blob Animation */
+@keyframes blob {
+    0%, 100% {
+        transform: translate(0, 0) scale(1);
+    }
+    33% {
+        transform: translate(30px, -50px) scale(1.1);
+    }
+    66% {
+        transform: translate(-20px, 20px) scale(0.9);
+    }
+}
+
+.animate-blob {
+    animation: blob 7s infinite;
+}
+
+.animation-delay-2000 {
+    animation-delay: 2s;
+}
+
+.animation-delay-4000 {
+    animation-delay: 4s;
+}
+
+/* Fade In Up Animation */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in-up {
+    animation: fadeInUp 0.8s ease-out forwards;
+    opacity: 0;
+}
+
+/* Fade In Left Animation */
+@keyframes fadeInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.fade-in-left {
+    animation: fadeInLeft 0.8s ease-out forwards;
+    opacity: 0;
+}
+
+/* Fade In Right Animation */
+@keyframes fadeInRight {
+    from {
+        opacity: 0;
+        transform: translateX(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.fade-in-right {
+    animation: fadeInRight 0.8s ease-out forwards;
+    opacity: 0;
+}
+
+/* Glow Effect for Buttons */
+@keyframes glow {
+    0%, 100% {
+        box-shadow: 0 0 20px rgba(59, 130, 246, 0.5);
+    }
+    50% {
+        box-shadow: 0 0 30px rgba(59, 130, 246, 0.8);
+    }
+}
+
+.active-glow:hover {
+    animation: glow 1.5s ease-in-out infinite;
+}
+
+/* Skill Bar Animation */
+@keyframes fillBar {
+    from {
+        width: 0 !important;
+    }
+}
+
+.skill-bar {
+    animation: fillBar 1.5s ease-out forwards;
+}
+
+/* Typing Effect */
+@keyframes typing {
+    from {
+        width: 0;
+    }
+    to {
+        width: 100%;
+    }
+}
+
+@keyframes blink {
+    0%, 49%, 100% {
+        border-right: 3px solid #60a5fa;
+    }
+    50%, 99% {
+        border-right: 3px solid transparent;
+    }
+}
+
+#typing-effect {
+    display: inline-block;
+    overflow: hidden;
+    white-space: nowrap;
+    border-right: 3px solid #60a5fa;
+    animation: typing 4s steps(50, end), blink 1s step-end infinite;
+}
+
+/* ============ SCROLL REVEAL ANIMATIONS ============ */
+
+.reveal-section,
+.reveal-item,
+.project-card,
+.service-card,
+.skill-card {
+    opacity: 0;
+    transform: translateY(28px);
+    transition-property: opacity, transform;
+    transition-timing-function: ease-out;
+    transition-duration: 0.85s;
+    will-change: opacity, transform;
+}
+
+.reveal-section {
+    transition-duration: 0.95s;
+}
+
+.reveal-section.is-visible,
+.reveal-item.is-visible,
+.project-card.is-visible,
+.service-card.is-visible,
+.skill-card.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ============ FORM VALIDATION ============ */
+
+.form-error {
+    border-color: #ef4444 !important;
+}
+
+.form-error:focus {
+    border-color: #dc2626 !important;
+    box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1);
+}
+
+.error-message {
+    display: block;
+}
+
+.error-message.hidden {
+    display: none;
+}
+
+/* ============ SCROLLBAR STYLING ============ */
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #111827;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #3b82f6;
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #2563eb;
+}
+
+/* ============ MOBILE RESPONSIVE ============ */
+
+@media (max-width: 768px) {
+    .text-gradient {
+        font-size: 2.5rem;
+    }
+
+    #typing-effect {
+        font-size: inherit;
+    }
+
+    .reveal-section,
+    .reveal-item,
+    .project-card,
+    .service-card,
+    .skill-card {
+        transition-duration: 0.8s;
+    }
+}
+
+/* ============ ACCESSIBILITY ============ */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+    .reveal-section,
+    .reveal-item,
+    .project-card,
+    .service-card,
+    .skill-card {
+        opacity: 1 !important;
+        transform: none !important;
+    }
+}
+
+/* ============ DARK MODE OPTIMIZATIONS ============ */
+
+/* Better contrast for links */
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Custom focus states */
+a:focus,
+button:focus {
+    outline: 2px solid #3b82f6;
+    outline-offset: 2px;
+}
+
+/* Smooth transitions */
+* {
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Lock transition on hover to prevent flicker */
+button:hover,
+a:hover {
+    transition: none;
+}

@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upeksha Sewwandi - Software Engineering Student & Developer</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<!-- <body class="bg-gray-900 text-gray-100"> -->
+    <body class="bg-gray-900 text-gray-100 overflow-x-hidden">
+    <!-- ============ NAVBAR ============ -->
+    <nav class="fixed top-0 left-0 right-0 bg-gray-900 bg-opacity-95 backdrop-blur-sm z-50 border-b border-gray-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-center items-center h-16">
+                <!-- Menu Items -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="nav-link text-gray-100 hover:text-blue-400 transition-colors duration-300 font-medium relative group">
+                        Home
+                        <span class="nav-indicator absolute bottom-0 left-0 w-0 h-0.5 bg-blue-400 group-hover:w-full transition-all duration-300"></span>
+                    </a>
+                    <a href="#about" class="nav-link text-gray-100 hover:text-blue-400 transition-colors duration-300 font-medium relative group">
+                        About
+                        <span class="nav-indicator absolute bottom-0 left-0 w-0 h-0.5 bg-blue-400 group-hover:w-full transition-all duration-300"></span>
+                    </a>
+                    <a href="#projects" class="nav-link text-gray-100 hover:text-blue-400 transition-colors duration-300 font-medium relative group">
+                        Projects
+                        <span class="nav-indicator absolute bottom-0 left-0 w-0 h-0.5 bg-blue-400 group-hover:w-full transition-all duration-300"></span>
+                    </a>
+                    <a href="#services" class="nav-link text-gray-100 hover:text-blue-400 transition-colors duration-300 font-medium relative group">
+                        Services
+                        <span class="nav-indicator absolute bottom-0 left-0 w-0 h-0.5 bg-blue-400 group-hover:w-full transition-all duration-300"></span>
+                    </a>
+                    <a href="#skills" class="nav-link text-gray-100 hover:text-blue-400 transition-colors duration-300 font-medium relative group">
+                        Skills
+                        <span class="nav-indicator absolute bottom-0 left-0 w-0 h-0.5 bg-blue-400 group-hover:w-full transition-all duration-300"></span>
+                    </a>
+                    <a href="#contact" class="nav-link text-gray-100 hover:text-blue-400 transition-colors duration-300 font-medium relative group">
+                        Contact
+                        <span class="nav-indicator absolute bottom-0 left-0 w-0 h-0.5 bg-blue-400 group-hover:w-full transition-all duration-300"></span>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                 <button id="mobile-menu-btn" class="absolute right-4 md:hidden text-gray-100 text-2xl">
+                <!-- <button id="mobile-menu-btn" class="hidden absolute right-4 md:hidden text-gray-100 text-2xl focus:outline-none"> -->
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-gray-800 border-t border-gray-700 py-4">
+            <a href="#home" class="block px-4 py-2 text-gray-100 hover:bg-gray-700 hover:text-blue-400 transition-colors">Home</a>
+            <a href="#about" class="block px-4 py-2 text-gray-100 hover:bg-gray-700 hover:text-blue-400 transition-colors">About</a>
+            <a href="#projects" class="block px-4 py-2 text-gray-100 hover:bg-gray-700 hover:text-blue-400 transition-colors">Projects</a>
+            <a href="#services" class="block px-4 py-2 text-gray-100 hover:bg-gray-700 hover:text-blue-400 transition-colors">Services</a>
+            <a href="#skills" class="block px-4 py-2 text-gray-100 hover:bg-gray-700 hover:text-blue-400 transition-colors">Skills</a>
+            <a href="#contact" class="block px-4 py-2 text-gray-100 hover:bg-gray-700 hover:text-blue-400 transition-colors">Contact</a>
+        </div>
+    </nav>
+
+    <!-- ============ HERO SECTION (HOME) ============ -->
+    <section id="home" class="min-h-screen flex items-center justify-center pt-16 bg-gradient-to-br from-gray-900 via-gray-900 to-gray-800 relative overflow-hidden">
+        <!-- Background Animation -->
+        <div class="absolute inset-0 opacity-20">
+            <div class="absolute top-10 left-10 w-72 h-72 bg-blue-500 rounded-full mix-blend-multiple filter blur-3xl opacity-20 animate-blob"></div>
+            <div class="absolute top-40 right-10 w-72 h-72 bg-purple-500 rounded-full mix-blend-multiple filter blur-3xl opacity-20 animate-blob animation-delay-2000"></div>
+            <div class="absolute -bottom-8 left-20 w-72 h-72 bg-pink-500 rounded-full mix-blend-multiple filter blur-3xl opacity-20 animate-blob animation-delay-4000"></div>
+        </div>
+
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <!-- Main Heading with Typing Effect -->
+            <h1 class="text-3xl sm:text-5xl md:text-7xl break-words font-bold mb-6 leading-tight">
+                <span id="typing-effect" class="text-gradient">Hello, I'm Upeksha Sewwandi</span>
+            </h1>
+
+            <!-- Subtitle -->
+            <p class="text-xl sm:text-2xl text-gray-300 mb-8 leading-relaxed fade-in-up" style="animation-delay: 0.2s;">
+                A passionate developer specializing in <span class="text-blue-400 font-semibold">AI & Machine Learning</span>, 
+                <span class="text-purple-400 font-semibold">Web Development</span>, and 
+                <span class="text-pink-400 font-semibold">Mobile Applications </span>
+            </p>
+
+            <!-- Description -->
+            <p class="text-lg text-gray-400 mb-12 max-w-2xl mx-auto fade-in-up" style="animation-delay: 0.4s;">
+                Building innovative solutions and exploring cutting-edge technologies. 
+                I'm dedicated to creating impactful projects that solve real-world problems.
+            </p>
+
+            <!-- Buttons -->
+            <div class="flex flex-col sm:flex-row gap-4 justify-center fade-in-up" style="animation-delay: 0.6s;">
+                <a href="#contact" class="btn-primary px-8 py-3 bg-blue-600 hover:bg-blue-700 text-white font-semibold rounded-lg transition-all duration-300 transform hover:scale-105 active-glow">
+                    <i class="fas fa-envelope mr-2"></i> Contact Me
+                </a>
+                <a href="assets/UpekshaSewwandi.pdf" download class="btn-secondary px-8 py-3 border-2 border-blue-400 text-blue-400 hover:bg-blue-400 hover:text-gray-900 font-semibold rounded-lg transition-all duration-300 transform hover:scale-105">
+                    <i class="fas fa-download mr-2"></i> Download CV
+                </a>
+            </div>
+
+            <!-- Scroll Indicator -->
+            <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+                <svg class="w-6 h-6 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ ABOUT SECTION ============ -->
+    <section id="about" class="min-h-screen flex items-center py-20 bg-gray-900 relative">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+            <h2 class="text-4xl md:text-5xl font-bold mb-12 text-center">About Me</h2>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <!-- Image -->
+                <div class="fade-in-left">
+                    <div class="relative">
+                        <div class="absolute inset-0 bg-gradient-to-br from-blue-400 to-purple-500 rounded-lg opacity-20 blur-lg"></div>
+                        <img src="image/1.jpg" 
+                             alt="Profile" class="w-full rounded-lg shadow-2xl relative z-10 transform hover:scale-105 transition-transform duration-300">
+                    </div>
+                </div>
+
+                <!-- Content -->
+                <div class="fade-in-right">
+                    <h3 class="text-2xl font-bold mb-4 text-blue-400">Who Am I?</h3>
+                    <p class="text-gray-300 mb-6 leading-relaxed">
+                        I'm a passionate Software Engineering student with a keen interest in artificial intelligence, web development, and mobile applications. 
+                        I love building projects that make a difference and continuously learning new technologies.
+                    </p>
+
+                    <h3 class="text-2xl font-bold mb-4 text-purple-400">Education</h3>
+                    <div class="mb-6">
+                        <p class="text-blue-400 font-semibold">Bachelor's in Software Engineering</p>
+                        <p class="text-gray-400">Java Institute For Advanced Technology � Expected Graduation: 2027</p>
+                    </div>
+
+                    <h3 class="text-2xl font-bold mb-4 text-pink-400">Interests</h3>
+                    <ul class="text-gray-300 space-y-2">
+                        <li class="flex items-center">
+                            <span class="inline-block w-2 h-2 bg-blue-400 rounded-full mr-3"></span>
+                            Artificial Intelligence & Machine Learning
+                        </li>
+                        <li class="flex items-center">
+                            <span class="inline-block w-2 h-2 bg-purple-400 rounded-full mr-3"></span>
+                            Full-Stack Web Development
+                        </li>
+                        <li class="flex items-center">
+                            <span class="inline-block w-2 h-2 bg-pink-400 rounded-full mr-3"></span>
+                            Mobile App Development (React Native)
+                        </li>
+                        <li class="flex items-center">
+                            <span class="inline-block w-2 h-2 bg-green-400 rounded-full mr-3"></span>
+                            Desktop Application Development (Java)
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ SKILLS SECTION ============ -->
+    <section id="skills" class="min-h-screen flex items-center py-20 bg-gray-800 relative">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+            <h2 class="text-4xl md:text-5xl font-bold mb-12 text-center">Skills & Expertise</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Skill Card 1: HTML -->
+                <div class="skill-card bg-gray-900 p-6 rounded-lg border border-gray-700 hover:border-blue-400 transition-all duration-300 transform hover:scale-105">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-code text-blue-400 text-3xl mr-4"></i>
+                        <h3 class="text-xl font-bold">HTML</h3>
+                    </div>
+                    <div class="flex items-center mb-2">
+                        <span class="text-gray-400 text-sm">Proficiency</span>
+                        <span class="text-blue-400 font-semibold text-sm ml-auto">90%</span>
+                    </div>
+                    <div class="w-full bg-gray-700 rounded-full h-2 overflow-hidden">
+                        <div class="bg-gradient-to-r from-blue-400 to-blue-600 h-2 rounded-full skill-bar" style="width: 90%"></div>
+                    </div>
+                </div>
+
+                <!-- Skill Card 2: CSS -->
+                <div class="skill-card bg-gray-900 p-6 rounded-lg border border-gray-700 hover:border-purple-400 transition-all duration-300 transform hover:scale-105">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-palette text-purple-400 text-3xl mr-4"></i>
+                        <h3 class="text-xl font-bold">CSS & Design</h3>
+                    </div>
+                    <div class="flex items-center mb-2">
+                        <span class="text-gray-400 text-sm">Proficiency</span>
+                        <span class="text-purple-400 font-semibold text-sm ml-auto">85%</span>
+                    </div>
+                    <div class="w-full bg-gray-700 rounded-full h-2 overflow-hidden">
+                        <div class="bg-gradient-to-r from-purple-400 to-purple-600 h-2 rounded-full skill-bar" style="width: 85%"></div>
+                    </div>
+                </div>
+
+                <!-- Skill Card 3: JavaScript -->
+                <div class="skill-card bg-gray-900 p-6 rounded-lg border border-gray-700 hover:border-yellow-400 transition-all duration-300 transform hover:scale-105">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-bolt text-yellow-400 text-3xl mr-4"></i>
+                        <h3 class="text-xl font-bold">JavaScript</h3>
+                    </div>
+                    <div class="flex items-center mb-2">
+                        <span class="text-gray-400 text-sm">Proficiency</span>
+                        <span class="text-yellow-400 font-semibold text-sm ml-auto">88%</span>
+                    </div>
+                    <div class="w-full bg-gray-700 rounded-full h-2 overflow-hidden">
+                        <div class="bg-gradient-to-r from-yellow-400 to-yellow-600 h-2 rounded-full skill-bar" style="width: 88%"></div>
+                    </div>
+                </div>
+
+                <!-- Skill Card 4: Tailwind CSS -->
+                <div class="skill-card bg-gray-900 p-6 rounded-lg border border-gray-700 hover:border-cyan-400 transition-all duration-300 transform hover:scale-105">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-wind text-cyan-400 text-3xl mr-4"></i>
+                        <h3 class="text-xl font-bold">Tailwind CSS</h3>
+                    </div>
+                    <div class="flex items-center mb-2">
+                        <span class="text-gray-400 text-sm">Proficiency</span>
+                        <span class="text-cyan-400 font-semibold text-sm ml-auto">87%</span>
+                    </div>
+                    <div class="w-full bg-gray-700 rounded-full h-2 overflow-hidden">
+                        <div class="bg-gradient-to-r from-cyan-400 to-cyan-600 h-2 rounded-full skill-bar" style="width: 87%"></div>
+                    </div>
+                </div>
+
+                <!-- Skill Card 5: React Native -->
+                <div class="skill-card bg-gray-900 p-6 rounded-lg border border-gray-700 hover:border-blue-300 transition-all duration-300 transform hover:scale-105">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-mobile-alt text-blue-300 text-3xl mr-4"></i>
+                        <h3 class="text-xl font-bold">React Native</h3>
+                    </div>
+                    <div class="flex items-center mb-2">
+                        <span class="text-gray-400 text-sm">Proficiency</span>
+                        <span class="text-blue-300 font-semibold text-sm ml-auto">75%</span>
+                    </div>
+                    <div class="w-full bg-gray-700 rounded-full h-2 overflow-hidden">
+                        <div class="bg-gradient-to-r from-blue-300 to-blue-500 h-2 rounded-full skill-bar" style="width: 75%"></div>
+                    </div>
+                </div>
+               
+
+                <!-- Skill Card 6: AI/ML -->
+                <div class="skill-card bg-gray-900 p-6 rounded-lg border border-gray-700 hover:border-green-400 transition-all duration-300 transform hover:scale-105">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-brain text-green-400 text-3xl mr-4"></i>
+                        <h3 class="text-xl font-bold">AI & ML Basics</h3>
+                    </div>
+                    <div class="flex items-center mb-2">
+                        <span class="text-gray-400 text-sm">Proficiency</span>
+                        <span class="text-green-400 font-semibold text-sm ml-auto">70%</span>
+                    </div>
+                    <div class="w-full bg-gray-700 rounded-full h-2 overflow-hidden">
+                        <div class="bg-gradient-to-r from-green-400 to-green-600 h-2 rounded-full skill-bar" style="width: 70%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ PROJECTS SECTION ============ -->
+    <section id="projects" class="min-h-screen flex items-center py-20 bg-gray-900 relative">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+            <h2 class="text-4xl md:text-5xl font-bold mb-12 text-center">Featured Projects</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project Card 1 -->
+                <div class="project-card bg-gray-800 rounded-lg overflow-hidden border border-gray-700 hover:border-blue-400 transition-all duration-300 transform hover:scale-105 hover:shadow-2xl">
+                    <div class="relative overflow-hidden h-48 bg-gradient-to-br from-blue-500 to-blue-600">
+                        <img src="image/chatbot.png" alt="AI Chatbot" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-black bg-opacity-0 hover:bg-opacity-50 transition-all duration-300 flex items-center justify-center">
+                            <div class="text-white opacity-0 hover:opacity-100 transition-opacity duration-300">
+                                <i class="fas fa-eye text-3xl"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">AI Chatbot Application</h3>
+                        <p class="text-gray-400 mb-4">
+                            An intelligent chatbot powered by AI that assists users with questions and provides personalized responses using NLP.
+                        </p>
+                        <div class="mb-4">
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1 bg-blue-900 text-blue-200 rounded-full text-sm">OpenRouter</span>
+                                <span class="px-3 py-1 bg-purple-900 text-purple-200 rounded-full text-sm">Html</span>
+                                <span class="px-3 py-1 bg-pink-900 text-pink-200 rounded-full text-sm">Tailwind CSS</span>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <a href="#" class="flex-1 px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-lg text-center transition-colors duration-200">
+                                <i class="fas fa-globe mr-2"></i> Live Demo
+                            </a>
+                            <a href="#" class="flex-1 px-4 py-2 border border-blue-400 text-blue-400 hover:bg-blue-400 hover:text-gray-900 rounded-lg text-center transition-colors duration-200">
+                                <i class="fas fa-github mr-2"></i> GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project Card 2 -->
+                <div class="project-card bg-gray-800 rounded-lg overflow-hidden border border-gray-700 hover:border-purple-400 transition-all duration-300 transform hover:scale-105 hover:shadow-2xl">
+                    <div class="relative overflow-hidden h-48 bg-gradient-to-br from-purple-500 to-purple-600">
+                        <img src="image/cs.png" alt="E-Commerce" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-black bg-opacity-0 hover:bg-opacity-50 transition-all duration-300 flex items-center justify-center">
+                            <div class="text-white opacity-0 hover:opacity-100 transition-opacity duration-300">
+                                <i class="fas fa-eye text-3xl"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">E-Commerce Platform</h3>
+                        <p class="text-gray-400 mb-4">
+                            A full-stack e-commerce platform with user authentication, product management, and secure payment integration.
+                        </p>
+                        <div class="mb-4">
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1 bg-blue-900 text-blue-200 rounded-full text-sm">React</span>
+                                <span class="px-3 py-1 bg-green-900 text-green-200 rounded-full text-sm">Expo</span>
+                                <span class="px-3 py-1 bg-orange-900 text-orange-200 rounded-full text-sm">Hibernate</span>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <a href="#" class="flex-1 px-4 py-2 bg-purple-600 hover:bg-purple-700 text-white rounded-lg text-center transition-colors duration-200">
+                                <i class="fas fa-globe mr-2"></i> Live Demo
+                            </a>
+                            <a href="#" class="flex-1 px-4 py-2 border border-purple-400 text-purple-400 hover:bg-purple-400 hover:text-gray-900 rounded-lg text-center transition-colors duration-200">
+                                <i class="fas fa-github mr-2"></i> GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project Card 3 -->
+                <div class="project-card bg-gray-800 rounded-lg overflow-hidden border border-gray-700 hover:border-pink-400 transition-all duration-300 transform hover:scale-105 hover:shadow-2xl">
+                    <div class="relative overflow-hidden h-48 bg-gradient-to-br from-pink-500 to-pink-600">
+                        <img src="image/pos.png" alt="Mobile App" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-black bg-opacity-0 hover:bg-opacity-50 transition-all duration-300 flex items-center justify-center">
+                            <div class="text-white opacity-0 hover:opacity-100 transition-opacity duration-300">
+                                <i class="fas fa-eye text-3xl"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Point Of Sale System</h3>
+                        <p class="text-gray-400 mb-4">
+                            A comprehensive point of sale system designed for retail businesses to manage sales, inventory, and customer relationships.
+                        </p>
+                        <div class="mb-4">
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1 bg-blue-900 text-blue-200 rounded-full text-sm">Java</span>
+                                <span class="px-3 py-1 bg-red-900 text-red-200 rounded-full text-sm">MySQL</span>
+                                <!-- <span class="px-3 py-1 bg-cyan-900 text-cyan-200 rounded-full text-sm"></span> -->
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <a href="#" class="flex-1 px-4 py-2 bg-pink-600 hover:bg-pink-700 text-white rounded-lg text-center transition-colors duration-200">
+                                <i class="fas fa-globe mr-2"></i> Live Demo
+                            </a>
+                            <a href="#" class="flex-1 px-4 py-2 border border-pink-400 text-pink-400 hover:bg-pink-400 hover:text-gray-900 rounded-lg text-center transition-colors duration-200">
+                                <i class="fas fa-github mr-2"></i> GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ SERVICES SECTION ============ -->
+    <section id="services" class="min-h-screen flex items-center py-20 bg-gray-800 relative">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+            <h2 class="text-4xl md:text-5xl font-bold mb-12 text-center">Services</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service Card 1 -->
+                <div class="service-card bg-gray-900 p-8 rounded-lg border border-gray-700 hover:border-blue-400 transition-all duration-300 transform hover:scale-105 text-center">
+                    <div class="flex justify-center mb-6">
+                        <div class="w-16 h-16 bg-blue-500 rounded-lg flex items-center justify-center transform group-hover:scale-110 transition-transform duration-300">
+                            <i class="fas fa-code text-white text-3xl"></i>
+                        </div>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Web Development</h3>
+                    <p class="text-gray-400 mb-6">
+                        Building modern, responsive, and performant websites using the latest technologies like React, Next.js, and Tailwind CSS.
+                    </p>
+                    <a href="#contact" class="inline-block text-blue-400 hover:text-blue-300 transition-colors">
+                        Learn More <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div class="service-card bg-gray-900 p-8 rounded-lg border border-gray-700 hover:border-purple-400 transition-all duration-300 transform hover:scale-105 text-center">
+                    <div class="flex justify-center mb-6">
+                        <div class="w-16 h-16 bg-purple-500 rounded-lg flex items-center justify-center transform group-hover:scale-110 transition-transform duration-300">
+                            <i class="fas fa-mobile-alt text-white text-3xl"></i>
+                        </div>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Mobile App Development</h3>
+                    <p class="text-gray-400 mb-6">
+                        Developing cross-platform mobile applications using React Native that work seamlessly on iOS and Android devices.
+                    </p>
+                    <a href="#contact" class="inline-block text-purple-400 hover:text-purple-300 transition-colors">
+                        Learn More <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div class="service-card bg-gray-900 p-8 rounded-lg border border-gray-700 hover:border-pink-400 transition-all duration-300 transform hover:scale-105 text-center">
+                    <div class="flex justify-center mb-6">
+                        <div class="w-16 h-16 bg-pink-500 rounded-lg flex items-center justify-center transform group-hover:scale-110 transition-transform duration-300">
+                            <i class="fas fa-palette text-white text-3xl"></i>
+                        </div>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">UI/UX Design</h3>
+                    <p class="text-gray-400 mb-6">
+                        Creating beautiful, intuitive user interfaces with excellent user experience design principles and modern aesthetics.
+                    </p>
+                    <a href="#contact" class="inline-block text-pink-400 hover:text-pink-300 transition-colors">
+                        Learn More <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CONTACT SECTION ============ -->
+    <section id="contact" class="min-h-screen flex items-center py-20 bg-gray-900 relative">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+            <h2 class="text-4xl md:text-5xl font-bold mb-12 text-center">Get In Touch</h2>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Contact Form -->
+                <div class="fade-in-left">
+                    <h3 class="text-2xl font-bold mb-6">Send Me A Message</h3>
+                    <form id="contact-form" class="space-y-6">
+                        <!-- Name Field -->
+                        <div>
+                            <label for="name" class="block text-gray-300 mb-2 font-semibold">Full Name</label>
+                            <input type="text" id="name" name="name" required 
+                                   class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg text-gray-100 focus:outline-none focus:border-blue-400 transition-all duration-300 placeholder-gray-600"
+                                   placeholder="Type your name here...">
+                            <span class="error-message text-red-400 text-sm hidden"></span>
+                        </div>
+
+                        <!-- Email Field -->
+                        <div>
+                            <label for="email" class="block text-gray-300 mb-2 font-semibold">Email Address</label>
+                            <input type="email" id="email" name="email" required
+                                   class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg text-gray-100 focus:outline-none focus:border-blue-400 transition-all duration-300 placeholder-gray-600"
+                                   placeholder="Type your email here...">
+                            <span class="error-message text-red-400 text-sm hidden"></span>
+                        </div>
+
+                        <!-- Message Field -->
+                        <div>
+                            <label for="message" class="block text-gray-300 mb-2 font-semibold">Message</label>
+                            <textarea id="message" name="message" required rows="5"
+                                      class="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg text-gray-100 focus:outline-none focus:border-blue-400 transition-all duration-300 resize-none placeholder-gray-600"
+                                      placeholder="Your message here..."></textarea>
+                            <span class="error-message text-red-400 text-sm hidden"></span>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <button type="submit" class="w-full px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white font-semibold rounded-lg transition-all duration-300 transform hover:scale-105 active-glow">
+                            <i class="fas fa-paper-plane mr-2"></i> Send Message
+                        </button>
+                        <!-- Success Message -->
+                        <div id="form-success" class="hidden bg-green-900 border border-green-700 text-green-200 px-4 py-3 rounded-lg">
+                            <i class="fas fa-check-circle mr-2"></i> Thank you! I'll get back to you soon.
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Contact Information -->
+                <div class="fade-in-right">
+                    <h3 class="text-2xl font-bold mb-8">Connect With Me</h3>
+
+                    <div class="space-y-6 mb-8">
+                        <!-- Email -->
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-blue-600 rounded-lg flex items-center justify-center flex-shrink-0 mt-1">
+                                <i class="fas fa-envelope text-white"></i>
+                            </div>
+                            <div class="ml-4">
+                                <p class="text-gray-400 text-sm">Email</p>
+                                <a href="mailto:upekshasewwandisilva@gmail.com" class="text-white font-semibold hover:text-blue-400 transition-colors">
+                                    upekshasewwandisilva@gmail.com
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Phone -->
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-purple-600 rounded-lg flex items-center justify-center flex-shrink-0 mt-1">
+                                <i class="fas fa-phone text-white"></i>
+                            </div>
+                            <div class="ml-4">
+                                <p class="text-gray-400 text-sm">Phone</p>
+                                <a href="tel:+94776308299" class="text-white font-semibold hover:text-purple-400 transition-colors">
+                                    +94 77 630 8299
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Location -->
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-pink-600 rounded-lg flex items-center justify-center flex-shrink-0 mt-1">
+                                <i class="fas fa-map-marker-alt text-white"></i>
+                            </div>
+                            <div class="ml-4">
+                                <p class="text-gray-400 text-sm">Location</p>
+                                <p class="text-white font-semibold">Piliyandala, Sri Lanka</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Social Links -->
+                    <h3 class="text-xl font-bold mb-4">Social Media</h3>
+                    <div class="flex gap-4">
+                        <a href="https://github.com/Upeksha-Sewwandi" target="_blank" rel="noopener noreferrer" 
+                           class="w-12 h-12 bg-gray-800 hover:bg-blue-600 rounded-lg flex items-center justify-center transition-all duration-300 transform hover:scale-110">
+                            <i class="fab fa-github text-white text-lg"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/upeksha-silva-246t66" target="_blank" rel="noopener noreferrer"
+                           class="w-12 h-12 bg-gray-800 hover:bg-blue-500 rounded-lg flex items-center justify-center transition-all duration-300 transform hover:scale-110">
+                            <i class="fab fa-linkedin text-white text-lg"></i>
+                        </a>
+                        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer"
+                           class="w-12 h-12 bg-gray-800 hover:bg-blue-400 rounded-lg flex items-center justify-center transition-all duration-300 transform hover:scale-110">
+                            <i class="fab fa-twitter text-white text-lg"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="bg-gray-950 border-t border-gray-800 py-12">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+                <!-- Footer About -->
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Upeksha Sewwandi</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        A passionate software engineering student building innovative solutions with AI, web, and mobile technologies.
+                    </p>
+                </div>
+
+                <!-- Footer Links -->
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Quick Links</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#home" class="text-gray-400 hover:text-blue-400 transition-colors">Home</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-blue-400 transition-colors">About</a></li>
+                        <li><a href="#projects" class="text-gray-400 hover:text-blue-400 transition-colors">Projects</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-blue-400 transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Footer Social -->
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Follow Me</h3>
+                    <div class="flex gap-4">
+                        <a href="https://github.com/Upeksha-Sewwandi" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-blue-400 transition-colors text-lg">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/upeksha-silva-246t66/" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-blue-400 transition-colors text-lg">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-blue-400 transition-colors text-lg">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="border-t border-gray-800 pt-8 text-center">
+                <p class="text-gray-400 text-sm">
+                    &copy; 2026 Upeksha Sewwandi. All rights reserved. | Designed & Built with <span class="text-red-500">&#10084;</span> by Upeksha Sewwandi
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
